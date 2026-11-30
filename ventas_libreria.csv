@@ -1,0 +1,4 @@
+id,fecha,regla,subtotal,descuento,total
+3,2026-11-29 16:26:20,"Compra mayor a 100.000, 15 por ciento",151000.00,22650.00,128350.00
+2,2026-11-29 16:04:22,"Compra mayor a 100.000, 15 por ciento",324000.00,48600.00,275400.00
+1,2026-11-29 16:03:52,"Compra mayor a 100.000, 15 por ciento",200000.00,30000.00,170000.00
